@@ -18,8 +18,8 @@ python scripts/list_books.py
 # Markdown 表格，可粘贴到仓库 README
 python scripts/list_books.py --format markdown
 
-# JSON，给其他工具读
-python scripts/list_books.py --format json
+# JSON，给其他工具读（亦可写入仓库根目录 books.json）
+python scripts/list_books.py --format json > books.json
 
 # 指定扫描目录
 python scripts/list_books.py --root D:\books

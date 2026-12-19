@@ -72,6 +72,17 @@ def discover_books(root: Path) -> list[Book]:
     return books
 
 
+def discover_nonstandard_ebooks(root: Path) -> list[str]:
+    """根目录下未符合《书名》- 作者.ext 命名的电子书文件名。"""
+    names: list[str] = []
+    for path in sorted(root.iterdir()):
+        if not path.is_file() or path.suffix.lower() not in BOOK_EXTENSIONS:
+            continue
+        if not parse_book(path):
+            names.append(path.name)
+    return names
+
+
 def format_text(books: list[Book]) -> str:
     if not books:
         return "未找到符合命名规范的电子书。"
@@ -137,6 +148,15 @@ def main(argv: list[str] | None = None) -> int:
         "json": format_json,
     }
     print(formatters[args.format](books))
+    orphans = discover_nonstandard_ebooks(root)
+    if orphans:
+        print("", file=sys.stderr)
+        print(
+            f"提示：另有 {len(orphans)} 个文件未符合命名规范（未计入上表）：",
+            file=sys.stderr,
+        )
+        for name in orphans:
+            print(f"  - {name}", file=sys.stderr)
     return 0
 
 

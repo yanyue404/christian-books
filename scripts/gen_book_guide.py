@@ -118,7 +118,14 @@ KNOWN_AUTHORS_EN = {
 USER_AGENT = "christian-books-guide/1.0 (+https://github.com/yanyue404/christian-books)"
 SKIP_HINTS = ("电影", "电视剧", "動畫", "动画", "film", "TV series", "album", "消歧")
 COMMENTARY = ("注释", "解经", "释经", "讲章")
-SKIP_TITLES = {"希伯来书注释", "摩根解经丛卷·希伯来书", "圣灵论（繁体）", "试探、治死罪"}
+SKIP_TITLES = {
+    "希伯来书注释",
+    "摩根解经丛卷·希伯来书",
+    "圣灵论（繁体）",
+    "试探、治死罪",
+    "马太福音释经默想",
+    "马可福音释经默想",
+}
 
 PREFERRED_SITES = (
     "ivpress.com",
