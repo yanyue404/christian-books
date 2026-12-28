@@ -1,6 +1,6 @@
 # 脚本说明
 
-按用途分三组，均需 Python 3.9+，在**仓库根目录**执行。
+按用途分三组，均需 Python 3.10+，在**仓库根目录**执行。
 
 | 组 | 脚本 | 作用 |
 |----|------|------|
@@ -12,10 +12,14 @@
 | | [rebuild_pdf_toc.py](pdf/rebuild_pdf_toc.py) | 按 JSON 目录重建 PDF 书签 |
 | 推送 | [push_remote.py](push_remote.py) | 推送远端：LFS 带进度 + `git push` |
 
-`books/` 与 `push_remote.py` 只用标准库；`pdf/` 需要 `pypdf`，渲染加密 / JBIG2 扫描页还需要 `pymupdf`、`cryptography`：
+`books/` 与 `push_remote.py` 只用标准库；`pdf/` 的第三方依赖统一声明在仓库根目录 [requirements.txt](../requirements.txt)：
 
 ```powershell
-pip install pypdf pymupdf cryptography -i https://pypi.tuna.tsinghua.edu.cn/simple
+# 可选：先建虚拟环境
+python -m venv .venv; .venv\Scripts\Activate.ps1
+
+# 安装依赖（去掉镜像参数即走官方 PyPI）
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
 ## books/list_books.py

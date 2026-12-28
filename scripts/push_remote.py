@@ -18,7 +18,7 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
-PENDING_LINE = re.compile(r"^\t(.+) \(([0-9a-f]{40})\)\s*$")
+PENDING_LINE = re.compile(r"^\t(.+) \(([0-9a-f]{40,64})\)\s*$")
 UPLOAD_PROGRESS = re.compile(
     r"(?i)(uploading|upload).*?(\d+)\s*/\s*(\d+)|(\d+)\s*%\s*\((\d+)/(\d+)\)"
 )
@@ -216,7 +216,6 @@ def main(argv: list[str] | None = None) -> int:
 
     env = os.environ.copy()
     env["GIT_LFS_FORCE_PROGRESS"] = "1"
-    env["GIT_LFS_PROGRESS"] = "1"
     env["GIT_LFS_LOG_STATS"] = "1"
 
     git_env = env.copy()

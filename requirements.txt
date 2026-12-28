@@ -1,0 +1,7 @@
+# 仅 scripts/pdf/ 需要以下第三方包；scripts/books/ 与 scripts/push_remote.py 为纯标准库。
+# 安装（国内加速）：
+#   pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+pypdf>=6.9.1
+pymupdf>=2.3
+cryptography>=51.0.1
+pillow>=12.3.0

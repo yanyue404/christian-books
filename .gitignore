@@ -11,6 +11,7 @@ desktop.ini
 __pycache__/
 *.py[cod]
 *.pyo
+.venv/
 
 # Temp files
 *.tmp
