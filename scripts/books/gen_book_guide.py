@@ -76,6 +76,7 @@ KNOWN_EN_TITLES = {
     "属灵的真义": "True Spirituality",
     "人之废": "The Abolition of Man",
     "荣耀之重": "The Weight of Glory",
+    "稀世珍宝": "The Rare Jewel of Christian Contentment",
     "稀世珍宝：基督徒知足的秘诀": "The Rare Jewel of Christian Contentment",
     "殉道史": "Foxe's Book of Martyrs",
     "普世宣教手册": "Operation World",

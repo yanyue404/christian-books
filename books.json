@@ -1,5 +1,5 @@
 {
-  "count": 32,
+  "count": 33,
   "books": [
     {
       "title": "上帝恩典的留声机",
@@ -138,6 +138,12 @@
       "author": "莱尔",
       "format": "PDF",
       "filename": "《父母的责任》- 莱尔.pdf"
+    },
+    {
+      "title": "稀世珍宝：基督徒知足的秘诀",
+      "author": "巴罗夫",
+      "format": "PDF",
+      "filename": "《稀世珍宝：基督徒知足的秘诀》- 巴罗夫.pdf"
     },
     {
       "title": "胜过罪与试探",

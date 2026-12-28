@@ -53,6 +53,7 @@
 | 30 | 马可福音释经默想 | J.C. 莱尔 (J.C. Ryle) | PDF | [下载](《马可福音释经默想》-%20莱尔.pdf) | （释经默想，不写导读） |
 | 31 | 以基督为中心的讲道 | 布莱恩·查培尔 (Bryan Chapell) | PDF | [下载](《以基督为中心的讲道》-%20布莱恩·查培尔.pdf) | [简介与目录](guides/以基督为中心的讲道.md) |
 | 32 | 上帝恩典的留声机：讲道王子司布真 | 张文亮 | PDF | [下载](《上帝恩典的留声机》-%20张文亮.pdf) | [简介与目录](guides/上帝恩典的留声机.md) |
+| 33 | 稀世珍宝：基督徒知足的秘诀 | 耶利米·巴罗夫 (Jeremiah Burroughs) | PDF | [下载](《稀世珍宝：基督徒知足的秘诀》-%20巴罗夫.pdf) | [简介与目录](guides/稀世珍宝.md) |
 
 **参考（非单书电子书）**：[A 推荐基督教作者（61位）.pdf](A%20推荐基督教作者（61位）.pdf)
 
@@ -78,7 +79,6 @@
 | 柔和谦卑 | 戴恩·奥特伦 | [guides/柔和谦卑.md](guides/柔和谦卑.md) |
 | 人之废 | C. S. 路易斯 | [guides/人之废.md](guides/人之废.md) |
 | 荣耀之重 | C. S. 路易斯 | [guides/荣耀之重.md](guides/荣耀之重.md) |
-| 稀世珍宝 | 耶利米·巴罗夫 | [guides/稀世珍宝.md](guides/稀世珍宝.md) |
 | 殉道史 | 约翰·福克斯 | [guides/殉道史.md](guides/殉道史.md) |
 | 普世宣教手册 | 庄斯顿 / 万迪克 | [guides/普世宣教手册.md](guides/普世宣教手册.md) |
 
@@ -160,7 +160,7 @@
 
 - **理查德·薛伯斯 (Richard Sibbes)**：《压伤的芦苇》📖 [导读](guides/压伤的芦苇.md)、《福音的荣耀盛宴》📖 [导读](guides/福音的荣耀盛宴.md)
 - **约翰·弗拉维尔 (John Flavel)**：《保守你心》📖 [导读](guides/保守你心.md)
-- **耶利米·巴罗夫 (Jeremiah Burroughs)**：《稀世珍宝》📖 [导读](guides/稀世珍宝.md)
+- **耶利米·巴罗夫 (Jeremiah Burroughs)**：《稀世珍宝：基督徒知足的秘诀》📥 [本仓库下载](《稀世珍宝：基督徒知足的秘诀》-%20巴罗夫.pdf) · 📖 [导读](guides/稀世珍宝.md)
 - **约翰·福克斯 (John Foxe)**：《殉道史》📖 [导读](guides/殉道史.md)
 - **斯蒂芬·查诺克 (Stephen Charnock)**：《上帝的存在与属性》
 
@@ -277,6 +277,7 @@
 - A.W. Tozer：《渴慕神》 📥 [本仓库下载](《渴慕神》-%20陶恕.pdf)
 - Matthew McCullough：《勿忘死：通往永生盼望的惊人道路》 📥 [本仓库下载](《勿忘死：通往永生盼望的惊人道路》-%20马修·麦克劳.pdf)
 - Tony Reinke：《大阅读家》（Lit! A Christian Guide to Reading Books） 📥 [本仓库下载](《大阅读家》-%20托尼·莱因克.pdf)
+- Jeremiah Burroughs：《稀世珍宝：基督徒知足的秘诀》（*The Rare Jewel of Christian Contentment*） 📥 [本仓库下载](《稀世珍宝：基督徒知足的秘诀》-%20巴罗夫.pdf) · 📖 [导读](guides/稀世珍宝.md)
 
 ## 婚姻与家庭（Marriage & Family）
 
