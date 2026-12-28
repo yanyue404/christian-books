@@ -7,13 +7,13 @@
 # 用法:
     
 # 1. 纯文本列表（默认）
-python scripts/list_books.py
+python scripts/books/list_books.py
 
 # 2. Markdown 表格（可用于更新 README）
-python scripts/list_books.py --format markdown
+python scripts/books/list_books.py --format markdown
 
 # 3. JSON（便于其他工具读取）
-python scripts/list_books.py --format json
+python scripts/books/list_books.py --format json
 """
 
 from __future__ import annotations
@@ -45,8 +45,8 @@ class Book:
 
 
 def repo_root() -> Path:
-    """返回仓库根目录（scripts/ 的上一级）。"""
-    return Path(__file__).resolve().parent.parent
+    """返回仓库根目录（scripts/books/ 的上两级）。"""
+    return Path(__file__).resolve().parent.parent.parent
 
 
 def parse_book(path: Path) -> Book | None:

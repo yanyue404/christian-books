@@ -3,10 +3,10 @@
 从公开互联网资料（维基、书目库、网页检索、出版社书页）整理简介与目录。
 
 用法:
-    python scripts/gen_book_guide.py --title 天路历程 --author 约翰·班扬
-    python scripts/gen_book_guide.py --title 认识神 --author 巴刻 --en-title "Knowing God"
-    python scripts/gen_book_guide.py --from-repo --write
-    python scripts/gen_book_guide.py --title 渴慕神 --author 陶恕 --no-ai
+    python scripts/books/gen_book_guide.py --title 天路历程 --author 约翰·班扬
+    python scripts/books/gen_book_guide.py --title 认识神 --author 巴刻 --en-title "Knowing God"
+    python scripts/books/gen_book_guide.py --from-repo --write
+    python scripts/books/gen_book_guide.py --title 渴慕神 --author 陶恕 --no-ai
 """
 
 from __future__ import annotations

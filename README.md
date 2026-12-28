@@ -52,10 +52,11 @@
 | 29 | 马太福音释经默想 | J.C. 莱尔 (J.C. Ryle) | PDF | [下载](《马太福音释经默想》-%20莱尔.pdf) | （释经默想，不写导读） |
 | 30 | 马可福音释经默想 | J.C. 莱尔 (J.C. Ryle) | PDF | [下载](《马可福音释经默想》-%20莱尔.pdf) | （释经默想，不写导读） |
 | 31 | 以基督为中心的讲道 | 布莱恩·查培尔 (Bryan Chapell) | PDF | [下载](《以基督为中心的讲道》-%20布莱恩·查培尔.pdf) | [简介与目录](guides/以基督为中心的讲道.md) |
+| 32 | 上帝恩典的留声机：讲道王子司布真 | 张文亮 | PDF | [下载](《上帝恩典的留声机》-%20张文亮.pdf) | [简介与目录](guides/上帝恩典的留声机.md) |
 
 **参考（非单书电子书）**：[A 推荐基督教作者（61位）.pdf](A%20推荐基督教作者（61位）.pdf)
 
-> 书单同步：根目录运行 `python scripts/list_books.py`；机器可读清单见 [books.json](books.json)（可用 `python scripts/list_books.py --format json > books.json` 更新）。
+> 书单同步：根目录运行 `python scripts/books/list_books.py`；机器可读清单见 [books.json](books.json)（可用 `python scripts/books/list_books.py --format json > books.json` 更新）。
 
 ## 书籍简介与目录（guides）
 
@@ -289,7 +290,7 @@
 - **护教学与文化**：C.S. Lewis《返璞归真》📥 [下载](《返璞归真》-%20C.S.路易斯.pdf) · 📖 [导读](guides/返璞归真.md)、《魔鬼家书》📥 [本仓库下载](《魔鬼家书》-%20C.S.路易斯.pdf) · 📖 [导读](guides/魔鬼家书.md)、James Sire《别有洞天》📖 [导读](guides/别有洞天.md)、Francis Schaeffer《属灵的真义》📥 [下载](《属灵的真义》-%20弗朗西斯·薛华.pdf) · 📖 [导读](guides/属灵的真义.md)、Tim Keller 作品
 - **教会历史**：宗教改革相关传记（如加尔文、路德生平）
 - **祈祷与灵修**：Arthur T. Pierson 或 Puritan 祈祷经典
-- **传记**：George Marsden《乔纳森·爱德华兹传》、Arnold Dallimore《怀特腓传》等
+- **传记**：张文亮《上帝恩典的留声机：讲道王子司布真》📥 [下载](《上帝恩典的留声机》-%20张文亮.pdf) · 📖 [导读](guides/上帝恩典的留声机.md)、George Marsden《乔纳森·爱德华兹传》、Arnold Dallimore《怀特腓传》等
 
 ## 每日读经计划（Bible Reading Plans）
 

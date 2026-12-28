@@ -15,3 +15,6 @@ __pycache__/
 # Temp files
 *.tmp
 ~$*
+
+# 工作区（待处理的书、渲染页等，不入库）
+temp/
