@@ -223,7 +223,8 @@ def main(argv: list[str] | None = None) -> int:
     if pending and not args.skip_lfs:
         lfs_argv = [
             "git",
-            f"-c=lfs.concurrenttransfers={args.concurrent}",
+            "-c",
+            f"lfs.concurrenttransfers={args.concurrent}",
             "lfs",
             "push",
             remote,
